@@ -1,0 +1,2 @@
+# Evently - Event Management System Frontend
+This is the UI for Evently Event Management System. The objective is to create a platform for admins to create and manage events, and for attendees to register for the events.
