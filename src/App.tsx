@@ -1,6 +1,6 @@
 import './App.css'
 
-function App() {
+const App = () : React.JSX.Element => {
   return (
     <>
     </>
